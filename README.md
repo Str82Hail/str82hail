@@ -4,7 +4,7 @@
 
 <h2> <p align="center"> 𝐈𝐬𝐚𝐚𝐜 / 𝐇𝐚𝐬𝐮 / 𝐃𝐚𝐧𝐭𝐞 </p>
 <p> <h4><p align="center"> He/Him ⟢ 18 ⟢ ASD </p>
-  <p><p align="center">Usually I'm in another tab or playing a game, so please please feel free to whisper or add me if you want to interact!<br> I'm very friendly and open to roleplays if we're from the same media!! <br> <p/>
+  <p><p align="center">I'm always in another tab or playing a game, so please please feel free to whisper or add me if you want to interact!<br> I'm very friendly and open to roleplays if we're from the same media!!<br> <p/>
     
 <p><p align="center">If you want to interact outside of PT, add/follow me on any of my linked accounts!!</p>
   
@@ -12,7 +12,7 @@
 
 <h2> <p align="center"> BYI / DNI<br></p>
 <p> <h4><p align="center"><em>Please</em> do not cuddle or do anything romantic towards me, I am happily taken and it makes me uncomfortable. :( <br>
-  I'm autistic and struggle with words, please take that into consideration if I reply slowly. <br> I have a basic DNI criteria. <br> If you're heavily religious, please refrain from interacting with me, I may respond badly. </p> 
+Hugging and sitting by me is okay and does make me happy!<br>I'm autistic and struggle with words, please take that into consideration if I reply slowly. <br> I have a basic DNI criteria. <br> If you're heavily religious, please refrain from interacting with me, I may respond badly. </p> 
 <br>
   
 <p align="center"><img width="350" height="77" alt="tumblr-39f4556798447b0c639995e9a571ab24-68b42200-250" src="https://github.com/user-attachments/assets/dc5d856a-3e80-41e1-b703-57100ce78de6" />
